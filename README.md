@@ -1,2 +1,2 @@
 # studybuddy-ai-proto
-This is prototype project 
+This is prototype project UPDATED
